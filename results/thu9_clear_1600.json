@@ -1,0 +1,89 @@
+{
+  "name": "thu9_clear_1600",
+  "seed": 0,
+  "config": {
+    "note": "Loc sach anh mua va suong mu (chi lay 112 anh synth ban ngay troi quang night=0, rain=0, fog=0), can bang voi real=5 (150 luot), giu mosaic=0.8 va tang iterations len muc toi da 1600 o imgsz=640.",
+    "real": 5,
+    "synth": {
+      "count": 112,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "scale": 0.5,
+      "translate": 0.1,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.3,
+      "mosaic": 0.8
+    },
+    "offline": {},
+    "iterations": 1600,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 150,
+    "synth": 112,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 284,
+  "labels": "a9d3291f6cc3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 15,
+        "fp": 12,
+        "ap50": 45.0,
+        "recall": 62.5,
+        "precision": 55.6
+      },
+      "car": {
+        "support": 105,
+        "tp": 72,
+        "fp": 12,
+        "ap50": 72.9,
+        "recall": 68.6,
+        "precision": 85.7
+      },
+      "all": {
+        "support": 129,
+        "tp": 87,
+        "fp": 24,
+        "ap50": 59.0,
+        "recall": 67.4,
+        "precision": 78.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 99.9,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}
