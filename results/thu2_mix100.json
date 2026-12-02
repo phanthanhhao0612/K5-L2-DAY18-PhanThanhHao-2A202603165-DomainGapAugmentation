@@ -1,0 +1,78 @@
+{
+  "name": "thu2_mix100",
+  "seed": 0,
+  "config": {
+    "note": "Giam so luong anh mo phong tu 200 xuong 100 (giu real=1) de kiem tra ti le tron it synth hon co giam nhieu domain gap va tang AP50 tren anh that khong.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 76,
+  "labels": "a9d3291f6cc3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 12,
+        "fp": 17,
+        "ap50": 36.9,
+        "recall": 50.0,
+        "precision": 41.4
+      },
+      "car": {
+        "support": 105,
+        "tp": 66,
+        "fp": 24,
+        "ap50": 65.9,
+        "recall": 62.9,
+        "precision": 73.3
+      },
+      "all": {
+        "support": 129,
+        "tp": 78,
+        "fp": 41,
+        "ap50": 51.4,
+        "recall": 60.5,
+        "precision": 65.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

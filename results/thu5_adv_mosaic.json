@@ -1,0 +1,88 @@
+{
+  "name": "thu5_adv_mosaic",
+  "seed": 0,
+  "config": {
+    "note": "Tu thu4_simple_aug, bat them augmentation nang cao mosaic=0.8 de tang mat do vat the nho va bi che khuat tren anh huan luyen.",
+    "real": 3,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "scale": 0.5,
+      "translate": 0.1,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "mosaic": 0.8
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 80,
+  "labels": "a9d3291f6cc3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 12,
+        "fp": 12,
+        "ap50": 45.9,
+        "recall": 50.0,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 105,
+        "tp": 61,
+        "fp": 9,
+        "ap50": 71.2,
+        "recall": 58.1,
+        "precision": 87.1
+      },
+      "all": {
+        "support": 129,
+        "tp": 73,
+        "fp": 21,
+        "ap50": 58.5,
+        "recall": 56.6,
+        "precision": 77.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      }
+    }
+  }
+}

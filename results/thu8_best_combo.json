@@ -1,0 +1,94 @@
+{
+  "name": "thu8_best_combo",
+  "seed": 0,
+  "config": {
+    "note": "Ket hop du lieu loc ban ngay (real=4, synth=150), offline FDA + copy-paste vat nho tren synth, online mosaic + bien doi co ban, imgsz=640, iterations=1200 va giam freeze=5 de backbone thich nghi domain anh that.",
+    "real": 4,
+    "synth": {
+      "count": 150,
+      "night": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "scale": 0.4,
+      "translate": 0.1,
+      "hsv_h": 0.015,
+      "hsv_s": 0.3,
+      "hsv_v": 0.3,
+      "mosaic": 0.6
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 2,
+      "paste_person": 2
+    },
+    "iterations": 1200,
+    "imgsz": 640,
+    "freeze": 5
+  },
+  "train_images": {
+    "real": 120,
+    "synth": 150,
+    "augmented": 150
+  },
+  "device": "0",
+  "train_seconds": 224,
+  "labels": "a9d3291f6cc3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 11,
+        "fp": 6,
+        "ap50": 49.5,
+        "recall": 45.8,
+        "precision": 64.7
+      },
+      "car": {
+        "support": 105,
+        "tp": 75,
+        "fp": 14,
+        "ap50": 77.6,
+        "recall": 71.4,
+        "precision": 84.3
+      },
+      "all": {
+        "support": 129,
+        "tp": 86,
+        "fp": 20,
+        "ap50": 63.5,
+        "recall": 66.7,
+        "precision": 81.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 3,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 88.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 3,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 94.1
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "thu7_mosaic_1200",
+  "seed": 0,
+  "config": {
+    "note": "Giai quyet underfitting cua thu5_adv_mosaic bang cach tang iterations tu 400 len 1200 va nang imgsz len 640 de phat hien tot hon vat the nho o xa, ket hop 120 luot anh that va 150 anh synth ban ngay khong suong mu.",
+    "real": 4,
+    "synth": {
+      "count": 150,
+      "night": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "scale": 0.4,
+      "translate": 0.1,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.3,
+      "mosaic": 0.8
+    },
+    "offline": {},
+    "iterations": 1200,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 120,
+    "synth": 150,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 209,
+  "labels": "a9d3291f6cc3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 15,
+        "fp": 16,
+        "ap50": 52.9,
+        "recall": 62.5,
+        "precision": 48.4
+      },
+      "car": {
+        "support": 105,
+        "tp": 71,
+        "fp": 14,
+        "ap50": 77.3,
+        "recall": 67.6,
+        "precision": 83.5
+      },
+      "all": {
+        "support": 129,
+        "tp": 86,
+        "fp": 30,
+        "ap50": 65.1,
+        "recall": 66.7,
+        "precision": 74.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}
