@@ -1,0 +1,22 @@
+{
+  "note": "Giai quyet underfitting cua thu5_adv_mosaic bang cach tang iterations tu 400 len 1200 va nang imgsz len 640 de phat hien tot hon vat the nho o xa, ket hop 120 luot anh that va 150 anh synth ban ngay khong suong mu.",
+  "real": 4,
+  "synth": {
+    "count": 150,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "scale": 0.4,
+    "translate": 0.1,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "mosaic": 0.8
+  },
+  "offline": {},
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 10
+}

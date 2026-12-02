@@ -1,0 +1,24 @@
+{
+  "note": "Thu offline augmentation nang cao: ap dung doi phong cach FDA (muon mau tu real_train) va dan them vat the nho (paste_car=3, paste_person=2) tren 100 anh synth ban ngay, tang iterations=800 de hoi tu.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 3,
+    "paste_person": 2,
+    "brightness": 0.2,
+    "contrast": 0.2
+  },
+  "iterations": 800,
+  "imgsz": 480,
+  "freeze": 10
+}
