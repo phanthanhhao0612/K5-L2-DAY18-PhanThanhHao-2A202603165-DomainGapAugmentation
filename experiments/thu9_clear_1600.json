@@ -1,0 +1,23 @@
+{
+  "note": "Loc sach anh mua va suong mu (chi lay 112 anh synth ban ngay troi quang night=0, rain=0, fog=0), can bang voi real=5 (150 luot), giu mosaic=0.8 va tang iterations len muc toi da 1600 o imgsz=640.",
+  "real": 5,
+  "synth": {
+    "count": 112,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "scale": 0.5,
+    "translate": 0.1,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "mosaic": 0.8
+  },
+  "offline": {},
+  "iterations": 1600,
+  "imgsz": 640,
+  "freeze": 10
+}

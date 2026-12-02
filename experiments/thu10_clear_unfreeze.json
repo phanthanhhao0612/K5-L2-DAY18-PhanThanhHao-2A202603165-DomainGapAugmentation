@@ -1,0 +1,24 @@
+{
+  "note": "Tu thu9_clear_1600, mo khoa toan bo backbone (freeze=0) va them mixup=0.15 de chong overfit, giup dac trung tang sau thich nghi tot hon voi nguoi va xe nho tren anh duong that o 1600 buoc.",
+  "real": 5,
+  "synth": {
+    "count": 112,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "scale": 0.5,
+    "translate": 0.1,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "mosaic": 0.8,
+    "mixup": 0.15
+  },
+  "offline": {},
+  "iterations": 1600,
+  "imgsz": 640,
+  "freeze": 0
+}
