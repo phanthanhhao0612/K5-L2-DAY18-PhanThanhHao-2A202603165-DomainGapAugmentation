@@ -1,0 +1,12 @@
+{
+  "note": "Giam so luong anh mo phong tu 200 xuong 100 (giu real=1) de kiem tra ti le tron it synth hon co giam nhieu domain gap va tang AP50 tren anh that khong.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

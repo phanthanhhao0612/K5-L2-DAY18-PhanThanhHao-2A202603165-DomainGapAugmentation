@@ -1,0 +1,14 @@
+{
+  "note": "Loc anh mo phong chi lay ban ngay khong suong mu (night=0, fog=0) cho gan boi canh anh that, dong thoi lap real=3 (90 luot) de can bang voi 100 anh synth.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
